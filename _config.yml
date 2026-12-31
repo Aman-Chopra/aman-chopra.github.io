@@ -6,7 +6,7 @@ description: >- # site description
   publications in machine learning and research in databases and concurrency.
 lang: en-US # default lang
 
-image: /assets/img/profile.jpg # This image used for Open Graph more info https://ogp.me/
+image: assets/img/profile.jpg # This image used for Open Graph more info https://ogp.me/
 repo: https://github.com/Aman-Chopra/aman-chopra.github.io # site repo [optional]
 mode: dark # default theme "dark" | "light"
 
