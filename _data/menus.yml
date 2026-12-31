@@ -2,6 +2,10 @@
   url: /
   external: false
 
+- title: About
+  url: /about/
+  external: false
+
 - title: Skills
   url: /skills/
   external: false
@@ -17,6 +21,10 @@
 - title: Publications
   url: /publications/
   external: false # set true if you using external link, see below
+
+- title: Resume
+  url: /assets/Aman_Chopra_Resume.pdf
+  external: true
 
 # Example:
 # - title: github

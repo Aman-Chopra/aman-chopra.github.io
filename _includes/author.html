@@ -3,7 +3,7 @@
     <img
       class="author-avatar"
       src="{{ site.author.avatar }}"
-      alt="{{ site.author.username }}"
+      alt="Portrait of {{ site.author.name }}"
     />
   </a>
   <h2 class="author-name"><a href="/">{{ site.author.name }}</a></h2>
@@ -17,24 +17,25 @@
     <!-- Minimalist Stats Grid -->
     <div class="stats-grid">
       <div class="stat-card">
-        <span class="stat-number">4+</span>
+        <span class="stat-number">{{ site.categories.publications | size }}</span>
         <span class="stat-label">Publications</span>
       </div>
       <div class="stat-card">
-        <span class="stat-number">5+</span>
+        <span class="stat-number">{{ site.categories.projects | size }}</span>
         <span class="stat-label">Key Projects</span>
       </div>
       <div class="stat-card">
-        <span class="stat-number">3+</span>
-        <span class="stat-label">SDE Roles</span>
+        <span class="stat-number">{{ site.categories.experiences | size }}</span>
+        <span class="stat-label">Roles &amp; Internships</span>
       </div>
     </div>
 
     <div class="hero-ctas">
       <a href="/projects/" class="btn btn-primary">Explore Projects</a>
-      <a href="/experience/" class="btn btn-secondary">My Journey</a>
+      <a href="/assets/Aman_Chopra_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">View Resume</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" class="btn btn-tertiary" target="_blank" rel="noopener">LinkedIn &#8599;</a>
     </div>
   {%- else -%}
-    <p class="author-subtitle">Software Engineer</p>
+    <p class="author-subtitle">SDE II at Amazon</p>
   {%- endif -%}
 </div>

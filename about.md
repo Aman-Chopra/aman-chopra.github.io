@@ -61,7 +61,7 @@ I am a software engineer dedicated to building scalable, low-latency distributed
       <p>{{ site.author.email }}</p>
     </div>
   </a>
-  <a href="https://github.com/{{ site.author.github }}" target="_blank" class="contact-card">
+  <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener" class="contact-card">
     <div class="contact-icon">🐙</div>
     <div class="contact-info">
       <h4>GitHub</h4>

@@ -1,10 +1,12 @@
 # Site settings
 title: Aman Chopra # site title
 description: >- # site description
-  Welcome to my site!
+  Aman Chopra is a Software Development Engineer II at Amazon in Vancouver,
+  building scalable distributed systems. NYU Courant CS graduate with
+  publications in machine learning and research in databases and concurrency.
 lang: en-US # default lang
 
-image: assets/img/profile.png # This image used for Open Graph more info https://ogp.me/
+image: /assets/img/profile.jpg # This image used for Open Graph more info https://ogp.me/
 repo: https://github.com/Aman-Chopra/aman-chopra.github.io # site repo [optional]
 mode: dark # default theme "dark" | "light"
 
@@ -12,15 +14,17 @@ mode: dark # default theme "dark" | "light"
 author:
   name: Aman Chopra # author name
   bio: >- # tell to the world
-    Aman is a driven and passionate individual with the goal of positively impacting society through his skills. 
-    He is an enthusiastic programmer with a keen interest in Software Development. 
-    Aman pursued his Master's in Computer Science from the Courant Institute of Mathematical Sciences at New York University, 
-    where he gained in-depth knowledge about Distributed Systems, Operating Systems, Databases, and Data Structures. 
-    Aman has completed his Bachelor's in Technology from the Manipal Institute of Technology, Manipal, India.
-  username: user # general username
+    I'm a Software Development Engineer II at Amazon in Vancouver, building
+    scalable, low-latency distributed systems. My focus areas are distributed
+    databases, MVCC and concurrency control, and real-time data processing.
+    I hold a Master's in Computer Science from NYU's Courant Institute and a
+    B.Tech from Manipal Institute of Technology, and I've published research
+    in machine learning, computer vision, and data analysis.
+  username: Aman-Chopra # general username
   github: Aman-Chopra # github username
-  twitter: twitter_username # twitter username
-  facebook: facebook_username # facebook username
+  linkedin: amchopra1 # linkedin username
+  twitter: # twitter username (leave blank if none)
+  facebook: # facebook username (leave blank if none)
   email: ac8511@nyu.edu # email adress
   avatar: /assets/img/profile.jpg # change with your own avatar
 

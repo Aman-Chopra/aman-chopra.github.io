@@ -55,7 +55,7 @@
     }}"
   />
   <meta name="referrer" content="no-referrer-when-downgrade" />
-  <meta property="fb:app_id" content="{{ site.fb_appid }}" />
+  {% if site.fb_appid %}<meta property="fb:app_id" content="{{ site.fb_appid }}" />{% endif %}
   <meta
     property="og:site_name"
     content="{% if page.title %}{{ page.title | escape }} | {{
@@ -70,10 +70,10 @@
   />
   {% if page.location %}
   <meta property="og:type" content="article" />
-  <meta
+  {% if site.author.facebook %}<meta
     property="article:publisher"
     content="https://web.facebook.com/{{ site.author.facebook }}"
-  />
+  />{% endif %}
   {% else %}
   <meta property="og:type" content="website" />
   {% endif %}
@@ -105,7 +105,7 @@
   <meta
     name="twitter:title"
     content="{% if page.title %}{{ page.title | escape }} | {{
-      site.author.twitter
+      site.author.name
     }}{% else %}{{ site.title | escape }}{% endif %}"
   />
   <meta
@@ -114,8 +114,8 @@
       page.url  | remove: 'index.html' | remove: '.html' | absolute_url
     }}"
   />
-  <meta name="twitter:site" content="@{{ site.author.twitter }}" />
-  <meta name="twitter:creator" content="@{{ site.author.twitter }}" />
+  {% if site.author.twitter %}<meta name="twitter:site" content="@{{ site.author.twitter }}" />
+  <meta name="twitter:creator" content="@{{ site.author.twitter }}" />{% endif %}
   <meta
     name="twitter:description"
     content="{{
@@ -155,8 +155,8 @@
     href="/assets/favicons/safari-pinned-tab.svg"
     color="#5bbad5"
   />
-  <meta name="apple-mobile-web-app-title" content="Jekyll Klise" />
-  <meta name="application-name" content="Jekyll Klise" />
+  <meta name="apple-mobile-web-app-title" content="{{ site.title }}" />
+  <meta name="application-name" content="{{ site.title }}" />
   <meta name="msapplication-TileColor" content="#da532c" />
   <meta name="theme-color" content="#2c2c2c" />
 
